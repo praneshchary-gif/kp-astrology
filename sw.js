@@ -1,6 +1,6 @@
 // Jai Sri Ram KP Astrology — offline service worker
 // Bump VERSION on every release so phones and PCs pick up the new software.
-const VERSION = 'suite-v8.1';
+const VERSION = 'suite-v8.2';
 const CORE = ['./', './index.html', './manifest.webmanifest',
   './kp/', './muhurtha/', './ashtakvarga/', './vivaha/',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png'];
