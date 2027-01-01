@@ -1,0 +1,56 @@
+{
+  "name": "Jai Sri Ram Astrology Software",
+  "short_name": "JSR Astrology",
+  "description": "Offline astrology software suite — Jai Sri Ram KP Astrology, Muhurtha Darpana, Ashtakvarga Darpana, Vivaha Kootami. Software developer: P. Pranesha Chary, FT, Sri Sri Sri Padamati Anjaneya Swamy Temple, Makthal · 9494886686",
+  "lang": "te",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fff8ee",
+  "theme_color": "#7a2e05",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "KP Astrology",
+      "url": "kp/",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Muhurtha Darpana",
+      "url": "muhurtha/"
+    },
+    {
+      "name": "Ashtakvarga Darpana",
+      "url": "ashtakvarga/"
+    },
+    {
+      "name": "Vivaha Kootami",
+      "url": "vivaha/"
+    }
+  ]
+}

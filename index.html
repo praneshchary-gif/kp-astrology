@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>జై శ్రీరామ్ జ్యోతిష సాఫ్ట్‌వేర్ | Jai Sri Ram Astrology Software</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#7a2e05">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans Telugu","Nirmala UI","Gautami",system-ui,sans-serif;background:#fff8ee;color:#3e2723;min-height:100vh;display:flex;flex-direction:column}
+header{background:linear-gradient(135deg,#7a2e05,#c0500e);color:#fff;text-align:center;padding:22px 14px 18px}
+header h1{margin:6px 0 2px;font-size:24px}
+header p{margin:0;opacity:.9;font-size:13px}
+.lang{position:absolute;right:12px;top:12px}
+.lang button{border:1px solid #ffd8a8;background:transparent;color:#fff;border-radius:14px;padding:3px 10px;font-weight:700;cursor:pointer}
+.lang button.on{background:#ffd8a8;color:#7a2e05}
+main{flex:1;max-width:900px;width:100%;margin:0 auto;padding:18px 14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+a.card{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #ead2b4;border-radius:14px;padding:18px 16px;box-shadow:0 3px 10px rgba(122,46,5,.08);transition:transform .12s,box-shadow .12s}
+a.card:hover,a.card:active{transform:translateY(-2px);box-shadow:0 8px 18px rgba(122,46,5,.18)}
+.ic{font-size:34px}
+.card h2{margin:6px 0 4px;font-size:18px;color:#8b2500}
+.card p{margin:0;font-size:13px;line-height:1.6;color:#5d4037}
+.go{margin-top:10px;font-weight:700;color:#1565c0;font-size:13px}
+#inst{display:none;margin:0 auto 6px;background:#1b5e20;color:#fff;border:0;border-radius:22px;padding:10px 20px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.note{max-width:900px;margin:0 auto;padding:0 14px 10px;font-size:12px;color:#6d4c41;text-align:center}
+footer{background:#3e2723;color:#ffe0b2;text-align:center;padding:12px;font-size:12.5px;line-height:1.7}
+footer b{color:#fff}
+</style>
+</head>
+<body>
+<header style="position:relative">
+  <div class="lang"><button id="bTe" class="on" onclick="setL('te')">తెలుగు</button> <button id="bEn" onclick="setL('en')">English</button></div>
+  <img src="icons/icon-192.png" alt="" width="64" height="64" style="border-radius:50%">
+  <h1 data-te="🙏 జై శ్రీరామ్ జ్యోతిష సాఫ్ట్‌వేర్" data-en="🙏 Jai Sri Ram Astrology Software"></h1>
+  <p data-te="KP · వేద జ్యోతిషం · ముహూర్తం · వివాహ పొంతన — అన్నీ ఆఫ్‌లైన్‌లో" data-en="KP · Vedic astrology · Muhurtha · Match making — all offline"></p>
+</header>
+<div style="text-align:center;padding-top:14px"><button id="inst" onclick="inst()" data-te="📲 ఫోన్ / కంప్యూటర్‌లో Install చేయండి" data-en="📲 Install on phone / computer"></button></div>
+<main>
+  <a class="card" href="kp/"><div class="ic">🔮</div><h2 data-te="జై శ్రీరామ్ KP ఆస్ట్రాలజీ" data-en="Jai Sri Ram KP Astrology"></h2>
+    <p data-te="జన్మ జాతకం, KP cusps, sub lords, ప్రశ్న (1–249 / 1–2193), 77 ప్రశ్నలు, BTR, దశా నావిగేటర్, జీవిత ఫలిత నివేదిక, లాల్ కితాబ్, రత్నాలు" data-en="Birth chart, KP cusps, sub lords, horary (1–249 / 1–2193), 77 questions, BTR, Dasha Navigator, Life Report, Lal Kitab, gemstones"></p><div class="go" data-te="తెరవండి →" data-en="Open →"></div></a>
+  <a class="card" href="muhurtha/"><div class="ic">🕉</div><h2 data-te="ముహూర్త దర్పణం" data-en="Muhurtha Darpana"></h2>
+    <p data-te="వివాహ, గృహ ప్రవేశ, ఇతర శుభ కార్యాలకు ముహూర్తాలు, శుద్ధి పట్టికలు" data-en="Muhurthas for marriage, house-warming and other auspicious events, with shuddhi tables"></p><div class="go" data-te="తెరవండి →" data-en="Open →"></div></a>
+  <a class="card" href="ashtakvarga/"><div class="ic">📊</div><h2 data-te="అష్టకవర్గ దర్పణం" data-en="Ashtakvarga Darpana"></h2>
+    <p data-te="భిన్నాష్టకవర్గ, సర్వాష్టకవర్గ, శోధనలు, గోచార ఫలితాలు" data-en="Bhinna and Sarva Ashtakavarga, reductions and transit results"></p><div class="go" data-te="తెరవండి →" data-en="Open →"></div></a>
+  <a class="card" href="vivaha/"><div class="ic">💑</div><h2 data-te="వివాహ కూటమి" data-en="Vivaha Kootami"></h2>
+    <p data-te="అష్టకూట పొంతన, దోష పరిశీలన, వధూవరుల కుండలులు" data-en="Ashtakoota matching, dosha checks and the couple's charts"></p><div class="go" data-te="తెరవండి →" data-en="Open →"></div></a>
+</main>
+<p class="note" data-te="ఒకసారి తెరిచాక internet లేకపోయినా పనిచేస్తుంది. Internet తో తెరిచినప్పుడు కొత్త version తానే వస్తుంది. ఊరి పేరు వెతకడానికి మాత్రమే internet కావాలి." data-en="After the first visit everything works without internet. New versions arrive automatically when opened online. Only place-name search needs internet."></p>
+<footer><span data-te="సాఫ్ట్‌వేర్ డెవలపర్" data-en="Software developer"></span>: <b>P. Pranesha Chary, FT</b><br>
+<span data-te="శ్రీ శ్రీ శ్రీ పడమటి ఆంజనేయ స్వామి దేవస్థానం, మక్తల్" data-en="Sri Sri Sri Padamati Anjaneya Swamy Temple, Makthal"></span> · 📞 <b>9494886686</b></footer>
+<script>
+function setL(l){document.querySelectorAll('[data-te]').forEach(e=>e.textContent=e.dataset[l]);bTe.className=l==='te'?'on':'';bEn.className=l==='en'?'on':'';document.documentElement.lang=l;try{localStorage.setItem('jsr_home_lang',l)}catch(e){}}
+let L='te';try{L=localStorage.getItem('jsr_home_lang')||'te'}catch(e){}setL(L);
+let dp=null;
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;document.getElementById('inst').style.display='inline-block';});
+async function inst(){if(!dp)return;dp.prompt();try{await dp.userChoice}catch(e){}dp=null;document.getElementById('inst').style.display='none';}
+window.addEventListener('appinstalled',()=>document.getElementById('inst').style.display='none');
+</script>
+</body>
+</html>
