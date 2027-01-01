@@ -2,7 +2,7 @@
 
 Offline astrology software suite:
 
-- 🔮 **Jai Sri Ram KP Astrology** (`kp/`) — horary (1–249 / 1–2193), cusp sub lords, significators, Ruling Planets, BTR, Dasha Navigator, 77 categorised questions, Life Report (Telugu / English), Lal Kitab remedies, gemstones and more.
+- 🔮 **Jai Sri Ram KP Astrology** (`kp/`) — horary (1–249 / 1–2193), cusp sub lords, significators, Ruling Planets, BTR, Dasha Navigator, 98 categorised questions, Life Report (Telugu / English), Lal Kitab remedies, gemstones and more.
 - 🕉 **Muhurtha Darpana** (`muhurtha/`)
 - 📊 **Ashtakvarga Darpana** (`ashtakvarga/`)
 - 💑 **Vivaha Kootami** (`vivaha/`)
